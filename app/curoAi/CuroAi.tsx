@@ -402,18 +402,6 @@ const renderBotResponse = (content: any) => {
     </div>
   );
 };
-                {dept.department}
-              </h3>
-              <p className="text-slate-600 dark:text-slate-300 text-sm">
-                {dept.description}
-              </p>
-            </motion.div>
-          ))}
-        </div>
-      </ResponseSection>
-    </div>
-  );
-};
 
 const CuroAI = () => {
   const [loading, setLoading] = React.useState(false);

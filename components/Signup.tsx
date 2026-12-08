@@ -149,12 +149,12 @@ const PatientSignUp = () => {
 
   const itemVariants = {
     hidden: { opacity: 0, y: 10 },
-    show: { opacity: 1, y: 0, transition: { type: "tween", duration: 0.3 } },
+    show: { opacity: 1, y: 0, transition: { type: "tween" as const, duration: 0.3 } },
   };
 
   const stepVariants = {
     hidden: { x: 30, opacity: 0 },
-    visible: { x: 0, opacity: 1, transition: { type: "tween", duration: 0.3 } },
+    visible: { x: 0, opacity: 1, transition: { type: "tween" as const, duration: 0.3 } },
     exit: { x: -30, opacity: 0, transition: { duration: 0.2 } },
   };
 
